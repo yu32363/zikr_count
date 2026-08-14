@@ -1,0 +1,89 @@
+{
+  "@@locale": "en",
+  "appTitle": "Zikr Count",
+  "@appTitle": {"description": "Application title"},
+
+  "tabCount": "Count",
+  "@tabCount": {"description": "Bottom navigation label for the counting page"},
+  "tabSummary": "Summary",
+  "@tabSummary": {"description": "Bottom navigation label for the summary page"},
+
+  "settingsButtonTooltip": "Settings",
+  "@settingsButtonTooltip": {"description": "Tooltip for the settings icon button"},
+  "settingsTitle": "Settings",
+  "@settingsTitle": {"description": "Title of the settings sheet"},
+  "settingsHapticLabel": "Haptic feedback on tap",
+  "@settingsHapticLabel": {"description": "Label for the haptic feedback toggle"},
+
+  "labelSave": "Save",
+  "@labelSave": {"description": "Generic Save button label"},
+  "labelClose": "Close",
+  "@labelClose": {"description": "Generic Close button label"},
+  "labelCancel": "Cancel",
+  "@labelCancel": {"description": "Generic Cancel button label"},
+  "labelOk": "OK",
+  "@labelOk": {"description": "Generic OK button label"},
+
+  "summaryDateLabel": "Date",
+  "@summaryDateLabel": {"description": "Label preceding the DD/MM/YYYY date on the summary page"},
+  "summarySavedConfirmation": "Summary saved to gallery",
+  "@summarySavedConfirmation": {"description": "Snackbar shown after a successful gallery save"},
+  "summarySaveError": "Could not save image. Please check gallery permission.",
+  "@summarySaveError": {"description": "Snackbar shown when the gallery save fails or permission is denied"},
+
+  "wordPickerTitle": "Select Zikr",
+  "@wordPickerTitle": {"description": "Title of the bottom sheet listing all zikr words"},
+
+  "languageDropdownTooltip": "Language",
+  "@languageDropdownTooltip": {"description": "Tooltip for the language dropdown"},
+
+  "countSemanticLabel": "Tap to count, current {count}",
+  "@countSemanticLabel": {
+    "description": "Accessibility label for the big count button",
+    "placeholders": {
+      "count": {"type": "int"}
+    }
+  },
+
+  "resetButtonTooltip": "Reset counts",
+  "@resetButtonTooltip": {"description": "Tooltip for the manual reset icon button"},
+  "resetDialogTitle": "Reset all counts?",
+  "@resetDialogTitle": {"description": "Title of the manual reset confirmation dialog"},
+  "resetDialogMessage": "This will reset all zikr counts to 0 right now. Counts already reset automatically at the start of each new day, so you usually don't need to do this manually.",
+  "@resetDialogMessage": {"description": "Message explaining the manual reset, noting the automatic daily reset"},
+  "resetConfirmButton": "Reset",
+  "@resetConfirmButton": {"description": "Button that confirms the manual reset"},
+
+  "supportButtonTooltip": "Support the muslim developer (Yusuf)",
+  "@supportButtonTooltip": {"description": "Tooltip for the support/donate icon button"},
+  "supportDialogTitle": "Support the muslim developer (Yusuf)",
+  "@supportDialogTitle": {"description": "Title of the support/donate dialog"},
+  "supportDialogMessage": "If this app helps your ibadah, you can support the developer with Bitcoin:",
+  "@supportDialogMessage": {"description": "Message shown in the support/donate dialog"},
+  "supportCopyButton": "Copy address",
+  "@supportCopyButton": {"description": "Button to copy the BTC address to the clipboard"},
+  "supportCopiedConfirmation": "Address copied",
+  "@supportCopiedConfirmation": {"description": "Snackbar shown after the BTC address is copied"},
+
+  "name_subhanallah": "Subhanallah",
+  "@name_subhanallah": {"description": "Readable name/transliteration of Subhanallah in this language's script"},
+  "name_alhamdulillah": "Alhamdulillah",
+  "@name_alhamdulillah": {"description": "Readable name/transliteration of Alhamdulillah in this language's script"},
+  "name_la_ilaha_illallah": "La ilaha illallah",
+  "@name_la_ilaha_illallah": {"description": "Readable name/transliteration of La ilaha illallah in this language's script"},
+  "name_allahu_akbar": "Allahu Akbar",
+  "@name_allahu_akbar": {"description": "Readable name/transliteration of Allahu Akbar in this language's script"},
+  "name_astaghfirullah": "Astaghfirullah",
+  "@name_astaghfirullah": {"description": "Readable name/transliteration of Astaghfirullah in this language's script"},
+
+  "meaning_subhanallah": "Glory be to Allah",
+  "@meaning_subhanallah": {"description": "English meaning of Subhanallah"},
+  "meaning_alhamdulillah": "Praise be to Allah",
+  "@meaning_alhamdulillah": {"description": "English meaning of Alhamdulillah"},
+  "meaning_la_ilaha_illallah": "There is no god but Allah",
+  "@meaning_la_ilaha_illallah": {"description": "English meaning of La ilaha illallah"},
+  "meaning_allahu_akbar": "Allah is the Greatest",
+  "@meaning_allahu_akbar": {"description": "English meaning of Allahu Akbar"},
+  "meaning_astaghfirullah": "I seek forgiveness from Allah",
+  "@meaning_astaghfirullah": {"description": "English meaning of Astaghfirullah"}
+}
